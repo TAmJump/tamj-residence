@@ -232,7 +232,7 @@ REPORT_TEMPLATE = """<!doctype html>
   <section class="report-section">
     <div class="section-title">From the Director</div>
     <h2 class="section-h">施設長からのメッセージ</h2>
-    <div class="message-block">{message}<div class="message-author">タムジレジデンス日本橋 施設長 / 大下 甚</div></div>
+    <div class="message-block">{message}<div class="message-author">タムジレジデンス日本橋 施設長</div></div>
   </section>
 
   <!-- 月ナビ -->
